@@ -1,4 +1,4 @@
-<img width="150" src="https://www.initialstate.com/images/initialstate-stack-medium.png" align="left">
+<img width="125" src="https://www.initialstate.com/images/initialstate-stack-medium.png" align="left">
 
 
 We want to stream all of our weather data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. Our data needs a destination. 
