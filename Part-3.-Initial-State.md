@@ -1,11 +1,11 @@
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Install the ISStreamer.png)](https://youtu.be/7tCEkx1xaP8)
+[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/InstalltheISStreamer.png)](https://youtu.be/7tCEkx1xaP8)
 
 We want to stream all of our weather data to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. Our data needs a destination. We will use Initial State as that destination.
 
-###Step 1: Register for Initial State Account
+### Step 1: Register for Initial State Account
 Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
 
-###Step 2: Install the ISStreamer
+### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Tian. In order to install the module, we need to first install the package manager [pip](https://pypi.python.org/pypi/pip).
 
 At the terminal inside of the Arduino web IDE, run the following commands:
@@ -19,14 +19,14 @@ pip install ISStreamer
 
 > **Note**: If you run into problems installing distribute, you may need to change your opkg package list endpoint. See this thread for how to do that: [https://github.com/aws/aws-iot-device-sdk-arduino-yun/issues/26](https://github.com/aws/aws-iot-device-sdk-arduino-yun/issues/26)
 
-###Step 3: Access Keys
+### Step 3: Access Keys
 Association with your Initial State account happens because of the Access Key parameter. If you go to your Initial State account in your web browser, click on your username in the top right, then go to “my account”, you will find your access key at the bottom of the page under “Streaming Access Keys”. It's the long series of letters and numbers.
 
 ![Access Keys](https://github.com/InitialState/beerfridge/wiki/img/access-keys.png)
 
 Every time you create a data stream, that access key will direct that data stream to your account (so don’t share your key with anyone).
 
-###Step 4: Run the Example
+### Step 4: Run the Example
 Create a Python script (with either vi, nano, or CodeMirror) named **stream.py** that contains the following:
 
 ```
@@ -50,7 +50,7 @@ Save and run the test script to make sure we can create a data stream to your In
 $ python stream.py
 ```
 
-###Step 5: Profit
+### Step 5: Profit
 Go back to your Initial State account in your web browser. A new data bucket called “Stream Example Tian” should have shown up on the left in your log shelf (you may have to refresh the page). Click on this bucket and then click on the Waves icon to view the test data.
 
 ![tian waves example](https://cloud.githubusercontent.com/assets/10930201/25750760/51835fde-3178-11e7-88bb-990d4c3f404a.png)
@@ -61,4 +61,4 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 You are now ready to start streaming real data from Wunderground and more.
 
-[<< Part 1: How to Use the Wunderground API](Part-1.-How-to-Use-the-Wunderground-API) - [Part 1: A Wunderground Dashboard >>](Part-1.-A-Wunderground-Dashboard)
+[<< Part 3: How to Use the Wunderground API](Part-3.-How-to-Use-the-Wunderground-API) - [Part 3: A Wunderground Dashboard >>](Part-3.-A-Wunderground-Dashboard)
