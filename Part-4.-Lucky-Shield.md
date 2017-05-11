@@ -16,4 +16,4 @@ To attach the Lucky shield to the Tian, simply align the pins and push down. **_
 
 [PICTURE]
 
-[<< Part 3: A Wunderground Dashboard](Part-3.-A-Wunderground-Dashboard) - [Part 4: Streaming from the Shield](Part-4.-Streaming-from-the-Shield)
+[<< Part 3: A Wunderground Dashboard](Part-3.-A-Wunderground-Dashboard) - [Part 4: Streaming from the Shield >>](Part-4.-Streaming-from-the-Shield)
