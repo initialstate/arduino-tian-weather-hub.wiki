@@ -19,7 +19,7 @@ From here, you'll be able to access the python file that we'll run to create our
 
 Before you run it, you need to set your desired parameters and insert your keys. Nano into the TianWunderground.py file by typing:
 
-    $ nano TianWunderground.py
+nano TianWunderground.py
 
 
 Then edit the section near the top of the script:
@@ -42,7 +42,7 @@ You need to set the desired state and city. You also have to insert your Wunderg
 Once you have your parameters set, you are ready to run your script:
 
 ```
-$ python TianWunderground.py
+python TianWunderground.py
 ```
 
 If you want to leave this script running uninterrupted for a long time, you can use the nohup command (no hang-up) as follows:
