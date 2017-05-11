@@ -18,9 +18,9 @@ cd arduino-tian-weather-hub
 From here, you'll be able to access the python file that we'll run to create our weather dashboard.
 
 Before you run it, you need to set your desired parameters and insert your keys. Nano into the TianWunderground.py file by typing:
-
+```
 nano TianWunderground.py
-
+```
 
 Then edit the section near the top of the script:
 
