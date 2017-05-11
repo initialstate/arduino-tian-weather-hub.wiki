@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Using the wunderground api.png)](https://youtu.be/a9OLcLu_uW8)
+[![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Using20%the20%wunderground20%api.png)](https://youtu.be/a9OLcLu_uW8)
 
 In order to use the Wunderground API, you first need your own API key. Getting an API key is quick and free. 
 
@@ -134,4 +134,4 @@ Let's look at what is returned:
 
 Look at all of that glorious weather data. We just need to make a script to parse it, then ship it to a web-based dashboard. First, let's setup the destination for our data -> Initial State.
 
-[<< Part 1: Wunderground](Part-1.-Wunderground) - [Part 1: Initial State >>](Part-1.-Initial-State)
+[<< Part 3: Wunderground](Part-3.-Wunderground) - [Part 3: Initial State >>](Part-3.-Initial-State)
