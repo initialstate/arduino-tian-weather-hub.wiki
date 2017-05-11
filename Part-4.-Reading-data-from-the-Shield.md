@@ -1,4 +1,6 @@
-Open the IDE with your Tian powered on. Click on Tools and go to Board. Select "Arduino Tian" from the list. Still under Tools, go to Port and select either "arduino at xx.xx.xx.x (Arduino Tian)" or the "/dev/tty.usbmodem****" that reads "Arduino Tian" (if connected to your computer) after it.
+Open the IDE with your Tian powered on. Click on Tools and go to Board. Select "Arduino Tian" from the list. Still under Tools, go to Port and select the "/dev/tty.usbmodem****" that reads "Arduino Tian" (if connected to your computer) after it.
+
+> Note: You need to have your board connected to your computer for this step just to use the serial monitor
 
 Now that you have the IDE setup to interact with the Tian, we need to install a library to go with the Lucky shield.
 
