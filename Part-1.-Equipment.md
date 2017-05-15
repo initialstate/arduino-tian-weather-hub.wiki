@@ -1,5 +1,4 @@
-[PICTURE]
-
+![img_2142](https://cloud.githubusercontent.com/assets/10930201/26060173/d5dd0af4-3949-11e7-86be-100460807f62.JPG)
 Here is a list of the equipment that we will be using in this tutorial with links to where you can purchase each item.
 
 - **Arduino Tian**
