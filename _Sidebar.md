@@ -11,6 +11,4 @@
 - [**Part 4**: Lucky Shield](Part-4.-Lucky-Shield)
     - [Reading data from the Shield](Part-4.-Reading-data-from-the-Shield)
     - [Streaming from the Shield](Part-4.-Streaming-from-the-Shield)
-- [**Part 5**: Putting it All Together](Part-5.-Putting-it-All-Together)
-    - [The Final Script](Part-5.-The-Final-Script)
-    - [Your Personal Dashboard](Part-5.-Your-Personal-Dashboard)
+- [**Part 5**: Running on Boot](Part-5.-Running-on-Boot)
