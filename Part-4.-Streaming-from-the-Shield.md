@@ -20,4 +20,4 @@ Once your Tian is booted back up, get ready to run the [LuckyStream.ino](https:/
 
 Upload the sketch and you should see new tiles appear inside of your Wunderground bucket (this is because the bucket key, "tianweatherhub", is the same).
 
-[<< Part 4: Reading data from the Shield](Part-4.-Reading-data-from-the-Shield) - [Part 5: Putting it All Together >>](Part-5.-Putting-it-All-Together)
+[<< Part 4: Reading data from the Shield](Part-4.-Reading-data-from-the-Shield) - [Part 5: Running on Boot >>](Part-5.-Running-on-Boot)
