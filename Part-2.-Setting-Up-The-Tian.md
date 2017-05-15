@@ -1,3 +1,5 @@
+<img src="https://cdn-learn.adafruit.com/guides/images/000/001/024/medium800/Screen_Shot_2015-05-07_at_8.19.13_AM.png?1448302170">
+
 Getting started with the Tian is very straightforward.
 
 If you haven't downloaded the Arduino IDE (or if your IDE version is below 1.7.10), you can get it here: http://www.arduino.org/downloads
