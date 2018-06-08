@@ -1,4 +1,4 @@
-Now that we can stream from Weather Underground _and_ stream from our Lucky shield, wouldn't it be nice if both just happened automatically any time we powered on the Tian?
+Now that we can stream from Dark Sky _and_ stream from our Lucky shield, wouldn't it be nice if both just happened automatically any time we powered on the Tian?
 
 Lucky for us, starting .ino sketches on boot is Arduino's specialty, but what about the python script? Arduino also made this ridiculously easy thanks to the web IDE. Just navigate to your Tian's IP address or arduino.local again and find the Luci option in the menu. This will bring up another window with lots of tabs. Go to System -> Startup and scroll down to the bottom of the page.
 
