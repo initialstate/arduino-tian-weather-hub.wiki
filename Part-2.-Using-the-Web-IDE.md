@@ -2,6 +2,6 @@
 
 The main tool we're going to be using inside of the Arduino Web IDE is the Terminal, which can be found under Utilities in the main menu.
 
-All we have to do is install some things, and then we can get to streaming from Weather Underground in no time!
+All we have to do is install some things, and then we can get to streaming from Dark Sky in no time!
 
 [<< Part 2: Setting up the Tian](Part-2.-Setting-Up-The-Tian) - [Part 3: Wunderground >>](Part-3.-Wunderground)
