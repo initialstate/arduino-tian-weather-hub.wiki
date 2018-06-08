@@ -18,7 +18,7 @@ reboot
 
 Once your Tian is booted back up, get ready to run the [LuckyStream.ino](https://github.com/initialstate/arduino-tian-weather-hub/blob/master/LuckyStream.ino) sketch. _But first_ **add your Initial State access key to line 11**.
 
-Upload the sketch and you should see new tiles appear inside of your Wunderground bucket (this is because the bucket key, "tianweatherhub", is the same).
+Upload the sketch and you should see new tiles appear inside of your Dark Sky bucket (this is because the bucket key, "tianweatherhub", is the same).
 
 
 ![arduino tian dashboard](https://cloud.githubusercontent.com/assets/10930201/26061228/e9b09174-394c-11e7-94db-38c666328726.png)
