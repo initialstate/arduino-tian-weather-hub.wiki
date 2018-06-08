@@ -62,6 +62,6 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 ![tian tiles example](https://cloud.githubusercontent.com/assets/10930201/25750738/467128ce-3178-11e7-81de-bec91a142064.png)
 
-You are now ready to start streaming real data from Wunderground and more.
+You are now ready to start streaming real data from Dark Sky and more.
 
-[<< Part 3: How to Use the Wunderground API](Part-3.-How-to-Use-the-Wunderground-API) - [Part 3: A Wunderground Dashboard >>](Part-3.-A-Wunderground-Dashboard)
+[<< Part 3: How to Use the Dark Sky API](Part-3.-How-to-Use-the-Dark-Sky-API) - [Part 3: A Dark Sky Dashboard >>](Part-3.-A-Dark-Sky-Dashboard)
