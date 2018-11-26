@@ -4,4 +4,4 @@ The main tool we're going to be using inside of the Arduino Web IDE is the Termi
 
 All we have to do is install some things, and then we can get to streaming from Dark Sky in no time!
 
-[<< Part 2: Setting up the Tian](Part-2.-Setting-Up-The-Tian) - [Part 3: Wunderground >>](Part-3.-Wunderground)
+[<< Part 2: Setting up the Tian](Part-2.-Setting-Up-The-Tian) - [Part 3: Dark Sky >>](Part-3.-Dark-Sky)
