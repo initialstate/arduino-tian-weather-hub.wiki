@@ -6,7 +6,7 @@ We want to stream all of our weather data to a cloud service and have that servi
 We are going to use [Initial State](https://www.initialstate.com/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Arduino%20Tian%20Weather%20Hub%20-%20%5BSU%5D%20-%20Initial%20State%20webpage).
 
 ### Step 1: Register for Initial State Account
-Go [here](https://api.init.st/auth/#/register/?client=https:%2F%2Fiot.app.initialstate.com%2Fcb%2Fauth?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Arduino%20Tian%20Weather%20Hub%20-%20%5BSU%5D%20-%20Sign%20up) to create a new account.
+Go to [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20Arduino%20Tian%20Weather%20Hub%20-%20%5BSU%5D%20-%20Sign%20up) and create a new account.
 
 ### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your Tian. In order to install the module, we need to first install the package manager [pip](https://pypi.python.org/pypi/pip).
